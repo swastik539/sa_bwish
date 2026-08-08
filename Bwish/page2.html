@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Surprise 🎁</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-cake">🎁</div>
+    <div class="loader-text">Wrapping up the magic…</div>
+    <div class="loader-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="ambient" id="ambient"></div>
+
+  <nav class="nav">
+    <div class="nav-brand">✨ Her Special Day</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#quotes">Wishes</a>
+      <a href="#gift">Surprise</a>
+    </div>
+    <button class="music-toggle" id="musicToggle" title="Play music">
+      <span class="music-icon">🎵</span>
+    </button>
+  </nav>
+
+  <header class="hero" id="hero" style="min-height:60vh;">
+    <h1 class="hero-heading" id="typewriter"><span id="typewriterText"></span><span class="cursor-blink">&nbsp;</span></h1>
+    <p class="hero-subtitle">A few words, a few wishes, and one last surprise made just for you.</p>
+  </header>
+
+  <!-- QUOTES -->
+  <section id="quotes">
+    <div class="section-head reveal">
+      <h2>Wishes For You</h2>
+      <p>A little sparkle of love, wrapped into words.</p>
+    </div>
+    <div class="quotes-grid reveal">
+      <div class="quote-card"><div class="quote-mark">“</div><p class="quote-text">May your birthday be filled with love, laughter, and unforgettable moments.</p></div>
+      <div class="quote-card"><div class="quote-mark">“</div><p class="quote-text">You deserve endless happiness today and always.</p></div>
+      <div class="quote-card"><div class="quote-mark">“</div><p class="quote-text">Every year you shine brighter than before.</p></div>
+      <div class="quote-card"><div class="quote-mark">“</div><p class="quote-text">May all your dreams come true.</p></div>
+      <div class="quote-card"><div class="quote-mark">“</div><p class="quote-text">Keep smiling because the world is brighter with you in it.</p></div>
+    </div>
+  </section>
+
+  <!-- MESSAGE -->
+  <section id="message">
+    <div class="message-wrap reveal">
+      <h2>A Little Message For Sakhiii ❤️</h2>
+      <p>Happy Birthday! Thank you for bringing happiness wherever you go. May this year bless you with endless smiles, exciting adventures, good health, success, and beautiful memories. You deserve all the love and happiness in the world. Keep shining and never stop being the wonderful person you are. Wishing you the happiest birthday ever! ❤️</p>
+    </div>
+  </section>
+
+  <!-- GIFT SURPRISE -->
+  <section id="gift">
+    <div class="surprise-zone">
+      <div class="section-head reveal" style="margin-bottom:30px;">
+        <h2>One Last Surprise</h2>
+        <p>Go on, tap the gift box.</p>
+      </div>
+      <div class="gift-wrap" id="giftWrap">
+        <div class="gift" id="giftBox">🎁</div>
+      </div>
+      <div class="gift-hint" id="giftHint">Tap to open</div>
+      <div class="final-message" id="finalMessage">🎉 Happy Birthday! 🎂❤️</div>
+      <div class="made-with-love" id="madeWithLove">applepiee ❤️</div>
+    </div>
+  </section>
+
+  <footer>Made with 💗 for someone truly special</footer>
+  <footer>©~swastik..!!</footer>
+
+  <div class="fx-layer" id="fxLayer"></div>
+
+  <audio id="bgMusic" loop preload="none">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8f1c88b1a.mp3?filename=happy-birthday-piano-115304.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+  <script>
+    initShared({ typewrite: "You're Amazing ✨" });
+    initGiftBox();
+  </script>
+</body>
+</html>

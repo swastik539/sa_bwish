@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader">
+    <div class="loader-cake">🎂</div>
+    <div class="loader-text">Preparing something sweet…</div>
+    <div class="loader-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Ambient floating background -->
+  <div class="ambient" id="ambient"></div>
+
+  <!-- Nav -->
+  <nav class="nav">
+    <div class="nav-brand">✨ Sakshii's Special Day</div>
+    <div class="nav-links">
+      <a href="#hero">Home</a>
+      <a href="#memories">Memories</a>
+      <a href="page2.html">Surprise 🎁</a>
+    </div>
+    <button class="music-toggle" id="musicToggle" title="Play music">
+      <span class="music-icon">🎵</span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <h1 class="hero-heading" id="typewriter"><span id="typewriterText"></span><span class="cursor-blink">&nbsp;</span></h1>
+    <p class="hero-subtitle">Today is all about celebrating someone truly special.</p>
+    <div class="hero-cake">🎂</div>
+    <a href="page2.html" class="glow-btn" id="surpriseBtn">Open Your Surprise 🎁</a>
+    <div class="scroll-hint">
+      <span>Scroll for memories</span>
+      <span>↓</span>
+    </div>
+  </header>
+
+  <!-- MEMORIES -->
+  <section id="memories">
+    <div class="section-head reveal">
+      <h2>Beautiful Meoments </h2>
+      <p>Every picture holds a beautiful memory, and every memory makes today even more special.</p>
+    </div>
+
+    <div class="gallery reveal">
+      <div class="polaroid"><div class="frame"><img src="E:\Bwish\sak1.jpeg" alt="Memory 1"></div><div class="cap">❤️</div></div>
+      <div class="polaroid"><div class="frame"><img src="E:\Bwish\sak3.jpeg" alt="Memory 2"></div><div class="cap">💛</div></div>
+      <div class="polaroid"><div class="frame"><img src="E:\Bwish\sak2.jpeg" alt="Memory 4"></div><div class="cap">💙</div></div>
+      <div class="polaroid"><div class="frame"><img src="E:\Bwish\sak2.jpeg" alt="Memory 5"></div><div class="cap">💜</div></div>
+      <div class="polaroid"><div class="frame"><img src="E:\Bwish\sak3.jpeg" alt="Memory 7"></div><div class="cap">💝</div></div>
+      <div class="polaroid"><div class="frame"><img src="E:\Bwish\sak1.jpeg" alt="Memory 8"></div><div class="cap">🩵</div></div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:56px;" class="reveal">
+      <a href="page2.html" class="btn-secondary">Continue to your surprise →</a>
+    </div>
+  </section>
+
+  <footer>Made with 💗 for someone truly special</footer>
+
+  <audio id="bgMusic" loop preload="none">
+    <source src="E:\Bwish\haledill.aac" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+  <script>
+    initShared({ typewrite: "Happy Birthday ❤️" });
+  </script>
+</body>
+</html>
